@@ -1,4 +1,4 @@
-
+```vim
                                                        *tabular* *tabular.vim*
 
        #|#|#|#|#|          #|                  #|                     ~
@@ -257,3 +257,5 @@ plugin.  A short example plugin would look like this:
 <
 ==============================================================================
 vim:tw=78:fo=tcq2:isk=!-~,^*,^\|,^\":ts=8:ft=help:norl:
+
+```
